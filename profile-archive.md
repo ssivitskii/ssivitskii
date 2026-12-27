@@ -5,7 +5,7 @@
 <p align="center">
 <a href="https://t.me/ssivitskiy">Telegram</a> &nbsp; · &nbsp;
 <a href="https://www.linkedin.com/in/ssivitskiy">LinkedIn</a> &nbsp; · &nbsp;
-<a href="mailto:stepan.sivitsky@yandex.ru">Email</a>
+<a href="mailto:ssivitskii@outlook.com">Email</a>
 </p>
 
 I build **LLM applications and classical ML projects**, with a focus on developer tools, classification and recommender systems. Software Engineering student at **ITMO University · 2024–2028**.
