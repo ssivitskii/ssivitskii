@@ -21,11 +21,11 @@
 </p>
 
 <p>
-  <a href="https://github.com/ssivitskii/ds-bootcamp-avito"><picture><source media="(max-width: 600px)" srcset="assets/posters/search-mobile.svg"><img src="assets/posters/search.svg" width="100%" alt="Marketplace search, Avito bootcamp project: search by meaning finds what keywords miss. Recall in the top 50 rose from 80% to 86% on 1,200 held-out queries."></picture></a>
+  <a href="https://github.com/ssivitskii/ds-bootcamp-avito"><picture><source media="(max-width: 600px)" srcset="assets/posters/search-live-mobile.svg"><img src="assets/posters/search-live.svg" width="100%" alt="Marketplace search, Avito bootcamp project: search by meaning finds what keywords miss. Recall in the top 50 rose from 80% to 86% on 1,200 held-out queries."></picture></a>
 </p>
 
 <p>
-  <a href="https://github.com/ssivitskii/xg-lab"><picture><source media="(max-width: 600px)" srcset="assets/posters/shots-mobile.svg"><img src="assets/posters/shots.svg" width="425" alt="xG Lab: how likely is this shot to go in? Euro 2024 shots sized by the model’s goal probability. Data: StatsBomb."></picture></a>
+  <a href="https://github.com/ssivitskii/xg-lab"><picture><source media="(max-width: 600px)" srcset="assets/posters/shots-live-mobile.svg"><img src="assets/posters/shots-live.svg" width="425" alt="xG Lab: how likely is this shot to go in? Euro 2024 shots sized by the model’s goal probability. Data: StatsBomb."></picture></a>
   <a href="https://github.com/ssivitskii/osm-districts"><img src="assets/posters/districts.svg" width="415" alt="osm-districts: what kind of neighbourhood is this? Trained on St Petersburg, 82–96% right on control points in Kazan and Yekaterinburg."></a>
 </p>
 
