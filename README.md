@@ -29,7 +29,7 @@
   <a href="https://github.com/ssivitskii/osm-districts"><img src="assets/posters/districts.svg" width="415" alt="osm-districts: what kind of neighbourhood is this? Trained on St Petersburg, 82–96% right on control points in Kazan and Yekaterinburg."></a>
 </p>
 
-xG Lab runs in your browser: [take a shot](https://ssivitskii.github.io/xg-lab/).
+Try them in your browser: [catch fraud](https://ssivitskii.github.io/FraudGuard/) or [take a shot](https://ssivitskii.github.io/xg-lab/).
 
 ### Stack
 
