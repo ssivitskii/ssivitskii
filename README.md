@@ -1,16 +1,18 @@
 <p><picture>
-  <source media="(max-width: 600px)" srcset="assets/posters/hero-mobile.svg">
-  <img src="assets/posters/hero.svg" width="100%" alt="I build models that catch what shouldn’t get through. Stepan Sivitskii, data scientist, automated moderation at Avito.">
+  <source media="(max-width: 600px)" srcset="assets/posters/hero-live-mobile.svg">
+  <img src="assets/posters/hero-live.svg" width="100%" alt="I build models that catch what shouldn’t get through. Stepan Sivitskii, data scientist, automated moderation at Avito.">
 </picture></p>
 
 <p>
-  <a href="https://t.me/ssivitskii"><img src="assets/posters/contact-telegram.svg" height="48" alt="Telegram"></a>
-  <a href="https://www.linkedin.com/in/ssivitskiy"><img src="assets/posters/contact-linkedin.svg" height="48" alt="LinkedIn"></a>
-  <a href="mailto:ssivitskii@outlook.com"><img src="assets/posters/contact-email.svg" height="48" alt="Email"></a>
-  <a href="https://github.com/ssivitskii/ssivitskii/blob/main/Stepan_Sivitskii_ML.pdf"><img src="assets/posters/contact-resume.svg" height="48" alt="Résumé, PDF in Russian"></a>
+  <a href="https://t.me/ssivitskii"><picture><source media="(max-width: 600px)" srcset="assets/posters/btn-telegram-mobile.svg"><img src="assets/posters/btn-telegram.svg" alt="Telegram"></picture></a>
+  <a href="https://www.linkedin.com/in/ssivitskiy"><picture><source media="(max-width: 600px)" srcset="assets/posters/btn-linkedin-mobile.svg"><img src="assets/posters/btn-linkedin.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:ssivitskii@outlook.com"><picture><source media="(max-width: 600px)" srcset="assets/posters/btn-email-mobile.svg"><img src="assets/posters/btn-email.svg" alt="Email"></picture></a>
+  <a href="https://github.com/ssivitskii/ssivitskii/blob/main/Stepan_Sivitskii_ML.pdf"><picture><source media="(max-width: 600px)" srcset="assets/posters/btn-resume-mobile.svg"><img src="assets/posters/btn-resume.svg" alt="Résumé, PDF in Russian"></picture></a>
 </p>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/posters/experience-mobile.svg"><img src="assets/posters/experience.svg" width="100%" alt="Experience. Avito, now: data scientist, automated moderation, Platform &amp; Core. Yandex, before: ML intern, RAG and LLM evaluation for international search. ITMO, 2024–2028: information systems, bachelor’s student."></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/posters/career-mobile.svg"><img src="assets/posters/career.svg" width="100%" alt="Experience. Avito, now: data scientist, automated moderation, Platform &amp; Core. Yandex, before: ML intern, RAG and LLM evaluation for international search. ITMO, 2024–2028: information systems, bachelor’s student."></picture></p>
+
+<p><picture><source media="(max-width: 600px)" srcset="assets/posters/moderation-mobile.svg"><img src="assets/posters/moderation.svg" width="100%" alt="How automated moderation works, simplified: the model takes the clear cases, people take the hard ones. Listings pass a check, most are published, doubtful ones go to a person, violations are blocked."></picture></p>
 
 ### Projects
 
@@ -35,10 +37,10 @@ xG Lab runs in your browser: [take a shot](https://ssivitskii.github.io/xg-lab/)
 
 ### Merged into other people's projects
 
-<p><a href="https://github.com/DoubleML/doubleml-for-py/pull/422"><picture><source media="(max-width: 600px)" srcset="assets/posters/merged-doubleml-mobile.svg"><img src="assets/posters/merged-doubleml.svg" width="100%" alt="DoubleML, double machine learning in Python. Merged fix: Correct fold counts for clustered data with external sample splits."></picture></a></p>
-
-<p><a href="https://github.com/NethermindEth/dotnet-libp2p/pull/302"><picture><source media="(max-width: 600px)" srcset="assets/posters/merged-libp2p-mobile.svg"><img src="assets/posters/merged-libp2p.svg" width="100%" alt="dotnet-libp2p, peer-to-peer networking for .NET. Merged fix: Message size limits enforced in Kad-DHT."></picture></a></p>
-
-<p><a href="https://github.com/microcks/microcks-testcontainers-dotnet/pull/286"><picture><source media="(max-width: 600px)" srcset="assets/posters/merged-microcks-mobile.svg"><img src="assets/posters/merged-microcks.svg" width="100%" alt="Microcks Testcontainers, API mocks for tests. Merged fix: The network an ensemble creates is now disposed."></picture></a></p>
+<p>
+  <a href="https://github.com/DoubleML/doubleml-for-py/pull/422"><picture><source media="(max-width: 600px)" srcset="assets/posters/pr-doubleml-mobile.svg"><img src="assets/posters/pr-doubleml.svg" alt="DoubleML, double machine learning in Python. Merged fix: Correct fold counts for clustered data with external sample splits."></picture></a>
+  <a href="https://github.com/NethermindEth/dotnet-libp2p/pull/302"><picture><source media="(max-width: 600px)" srcset="assets/posters/pr-libp2p-mobile.svg"><img src="assets/posters/pr-libp2p.svg" alt="dotnet-libp2p, peer-to-peer networking for .NET. Merged fix: Message size limits enforced in Kad-DHT."></picture></a>
+  <a href="https://github.com/microcks/microcks-testcontainers-dotnet/pull/286"><picture><source media="(max-width: 600px)" srcset="assets/posters/pr-microcks-mobile.svg"><img src="assets/posters/pr-microcks.svg" alt="Microcks, API mocks for .NET tests. Merged fix: The network an ensemble creates is now disposed."></picture></a>
+</p>
 
 In review: [DiCE](https://github.com/interpretml/DiCE/pull/479) and [mlforecast](https://github.com/Nixtla/mlforecast/pull/821).
